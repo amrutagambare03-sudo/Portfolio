@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- <title>Amruta Gambare | Futuristic Portfolio</title> -->
+  <meta
+    name="description"
+    content="Premium futuristic portfolio of Amruta Gambare, aspiring software engineer, web developer, and robotics enthusiast."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="bg-orb orb-one" aria-hidden="true"></div>
+  <div class="bg-orb orb-two" aria-hidden="true"></div>
+  <div class="bg-orb orb-three" aria-hidden="true"></div>
+  <div class="grid-layer" aria-hidden="true"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a href="#top" class="brand" aria-label="Amruta Gambare home">
+        <span class="brand-mark">AG</span>
+        <span class="brand-text">
+          <strong>Amruta Gambare</strong>
+          <!-- <small>Software Engineer Portfolio</small> -->
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span></span>
+            <!-- Available for internships and developer opportunities -->
+          </div>
+          <p class="section-tag">Aspiring Software Engineer | Web Developer | Minor in Robotics</p>
+          <h1>Hi, I'm <span>Amruta Gambare</span></h1>
+          <p class="typing-line">
+            <span id="typingText"></span>
+            <span class="typing-caret"></span>
+          </p>
+          <p class="hero-description">
+            I build polished digital experiences and intelligent problem-solving systems with a focus on web development, AI-driven ideas, and robotics-inspired innovation.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="#projects">View Projects</a>
+            <a class="btn btn-secondary magnetic" href="assets/docs/Amruta_Gambare_Resume.html" download="Amruta_Gambare_Resume.html">Download Resume</a>
+          </div>
+
+          <div class="hero-stats">
+            <article class="stat-card glass-card reveal-card">
+              <strong>2028</strong>
+              <span>B.Tech CSE Graduation</span>
+            </article>
+            <article class="stat-card glass-card reveal-card">
+              <strong>Web + AI</strong>
+              <span>Real-world problem solving focus</span>
+            </article>
+            <article class="stat-card glass-card reveal-card">
+              <strong>Robotics</strong>
+              <span>Minor with future-facing curiosity</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="visual-panel glass-card">
+            <div class="visual-ring ring-one"></div>
+            <div class="visual-ring ring-two"></div>
+
+            <div class="profile-frame">
+              <div class="profile-halo"></div>
+              <img src="assets/images/AmrutaImage.jpeg" alt="Portrait of Amruta Gambare">
+            </div>
+
+            <!-- <div class="floating-chip chip-top">
+              <span class="chip-label">Focus</span>
+              <!-- <strong>Clean UI + Strong Logic</strong> -->
+            </div>
+            <!-- <div class="floating-chip chip-right"> -->
+              <!-- <span class="chip-label">Goal</span> -->
+              <!-- <strong>Professional Software Engineer</strong> -->
+            <!-- </div> -->
+            <!-- <div class="floating-chip chip-bottom"> -->
+              <!-- <span class="chip-label">Current Path</span> -->
+              <!-- <strong>Web Development, AI, Robotics</strong> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">About</p>
+          <h2>Driven by curiosity, grounded in engineering, and focused on meaningful impact.</h2>
+        </div>
+
+        <article class="about-panel glass-card reveal">
+          <div class="about-copy">
+            <p class="lead">
+              Passionate Computer Science student interested in Web Development, AI and Robotics. Focused on solving real-world problems using technology.
+            </p>
+            <p>
+              I enjoy turning ideas into elegant interfaces, learning through hands-on building, and shaping systems that feel useful, fast, and human-centered. My long-term goal is to grow into a professional software engineer who creates products with both technical depth and visual quality.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="mini-panel">
+              <span>Identity</span>
+              <strong>Aspiring Software Engineer</strong>
+            </div>
+            <div class="mini-panel">
+              <span>Education</span>
+              <strong>RIT, Islampur</strong>
+            </div>
+            <div class="mini-panel">
+              <span>Mindset</span>
+              <strong>Build, learn, refine</strong>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Skills</p>
+          <h2>Core technologies I use to create clean, responsive, and intelligent solutions.</h2>
+        </div>
+
+        <div class="skills-showcase">
+          <div class="skills-grid">
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">01</div>
+              <h3>C</h3>
+              <p>Strong foundation in programming logic, memory concepts, and structured problem solving.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">02</div>
+              <h3>C++</h3>
+              <p>Comfortable with object-oriented thinking, data structures, and efficient implementation.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">03</div>
+              <h3>Java</h3>
+              <p>Reliable application design with clean syntax, reusability, and scalable thinking.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">04</div>
+              <h3>JavaScript</h3>
+              <p>Interactive interfaces, smooth client-side behavior, and polished user experiences.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">05</div>
+              <h3>HTML</h3>
+              <p>Semantic structure for accessible, recruiter-ready, and production-friendly layouts.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">06</div>
+              <h3>CSS</h3>
+              <p>Premium visual systems with animation, responsiveness, and refined spacing.</p>
+            </article>
+            <article class="skill-card glass-card reveal">
+              <div class="skill-badge">07</div>
+              <h3>SQL</h3>
+              <p>Data querying and relational thinking for systems that depend on organized information.</p>
+            </article>
+          </div>
+
+          <article class="skills-meter glass-card reveal">
+            <div class="skills-meter-head">
+              <p class="section-tag">Capability Map</p>
+              <h3>Blending code, design sense, and practical implementation.</h3>
+            </div>
+
+            <div class="meter-list">
+              <div class="skill-meter" data-progress="86">
+                <div class="skill-meter-top">
+                  <span>Frontend Development</span>
+                  <span>86%</span>
+                </div>
+                <div class="bar-track"><span></span></div>
+              </div>
+              <div class="skill-meter" data-progress="83">
+                <div class="skill-meter-top">
+                  <span>Programming Fundamentals</span>
+                  <span>83%</span>
+                </div>
+                <div class="bar-track"><span></span></div>
+              </div>
+              <div class="skill-meter" data-progress="81">
+                <div class="skill-meter-top">
+                  <span>Problem Solving</span>
+                  <span>81%</span>
+                </div>
+                <div class="bar-track"><span></span></div>
+              </div>
+              <div class="skill-meter" data-progress="78">
+                <div class="skill-meter-top">
+                  <span>Database Logic</span>
+                  <span>78%</span>
+                </div>
+                <div class="bar-track"><span></span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Projects</p>
+          <h2>Selected work that reflects technical ambition and real-world thinking.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-label">AI System</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3>AI Based Food Wastage &amp; Hunger Prediction System</h3>
+            <p>
+              A concept-driven intelligent platform designed to analyze food wastage patterns and predict hunger demand, helping improve distribution planning and support socially impactful decision making.
+            </p>
+            <div class="project-stack">
+    
+              <span>JavaScript</span>
+              <span>Problem Solving</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-meta">
+              <span class="project-label">Detection System</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3>Animal Intrusion Detection System</h3>
+            <p>
+              A smart detection solution aimed at identifying animal intrusion in vulnerable areas using intelligent monitoring concepts, helping reduce risk and improve response efficiency.
+            </p>
+            <div class="project-stack">
+              <span>Computer Vision</span>
+              <span>Automation</span>
+              <span>Embedded Thinking</span>
+              <span>Safety Systems</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Education</p>
+          <h2>An academic path built around software, systems, and growth.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2026</span>
+            <div>
+              <h3>B.Tech Computer Science</h3>
+              <p>Rajarambapu Institute of Technology, Islampur</p>
+            </div>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2024</span>
+            <div>
+              <h3>HSC</h3>
+              <p>Mahatma Gandhi Vidyalay &amp; Jr College, Dahiwadi</p>
+            </div>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-year">2022</span>
+            <div>
+              <h3>SSC</h3>
+              <p>Shri Hanuman Vidyalay, Palashi</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Contact</p>
+          <h2>Let’s connect for internships, collaborations, and future opportunities.</h2>
+        </div>
+
+        <div class="contact-layout">
+          <article class="contact-panel glass-card reveal">
+            <p class="contact-kicker">Open to learning, building, and growing through meaningful software work.</p>
+            <h3>Get in touch</h3>
+            <p>
+              If you’re looking for a motivated developer with a strong eye for clean web experiences and a growing foundation in intelligent systems, I’d love to connect.
+            </p>
+
+            <div class="contact-list">
+              <a href="mailto:amrutagambare78@gmail.com">
+                <span>Email</span>
+                <strong>amrutagambare78@gmail.com</strong>
+              </a>
+              <a href="tel:9175142380">
+                <span>Phone</span>
+                <strong>+91 9175142380</strong>
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn">Li</a>
+              <a href="#" aria-label="GitHub">Gh</a>
+              <a href="#" aria-label="Instagram">Ig</a>
+            </div>
+          </article>
+
+          <form class="contact-form glass-card reveal" action="#" method="post">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="Your email address" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your project or opportunity" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Amruta Gambare. Designed with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
